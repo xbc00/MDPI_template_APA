@@ -1,0 +1,25 @@
+# LaTeX build files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.xdv
+
+# LaTeX editor files
+*.bak
+*.swp
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
